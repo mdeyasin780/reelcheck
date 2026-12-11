@@ -1,0 +1,15 @@
+[build-system]
+requires = []
+build-backend = "backend"
+backend-path = ["."]
+
+[project]
+name = "reelcheck"
+version = "0.1.0"
+description = "Validate video shot lists and emit FFmpeg concat manifests"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.scripts]
+reelcheck = "reelcheck:main"
